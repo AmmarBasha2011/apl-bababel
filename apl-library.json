@@ -1,0 +1,20 @@
+{
+  "name": "bababel",
+  "package": "bababel",
+  "version": "1.0.0",
+  "title": "مكتبة bababel — مكتبة bababel للغة APL للغة APL",
+  "description": "مكتبة bababel للغة APL. كلمات عربية للغة APL تلف حزمة bababel.",
+  "entry": "bababel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bababel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bababel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bababel"
+}
