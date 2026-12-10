@@ -3,7 +3,7 @@
  "package": "bababel",
  "version": "1.0.0",
  "title": "مكتبة bababel للغة APL",
- "description": "مكتبة bababel للغة APL. كلمات عربية للغة APL تلف حزمة bababel.",
+ "description": "استهلاك الرسائل ونشرها بأسماء عربية: تطبيق المستهلك وإرسال الرسائل.",
  "entry": "bababel_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
